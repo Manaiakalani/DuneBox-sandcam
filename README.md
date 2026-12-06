@@ -171,7 +171,7 @@ DuneBox-sandcam/
 
 - **[sandcam](https://github.com/martinellimakes/sandcam)** by martinellimakes: the Python AR sandbox this project is derived from.
 - **[Magic-Sand](https://github.com/thomwolf/Magic-Sand)** by Thomas Wolf & Rasmus R. Paulsen: cross-platform AR sandbox inspiration
-- **[SARndbox](https://github.com/KeckCAVES/SARndbox)** by Oliver Kreylos (UC Davis): the original AR sandbox. [Official site](https://arsandbox.ucdavis.edu/)
+- **[SARndbox](https://github.com/KeckCAVES/SARndbox)** by Oliver Kreylos (UC Davis): the original AR sandbox. [Official site](https://web.cs.ucdavis.edu/~okreylos/ResDev/SARndbox/MainPage.html)
 - [r/arsandbox](https://reddit.com/r/arsandbox): community subreddit
 
 ## License
