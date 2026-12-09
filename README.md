@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="docs/assets/logo.svg" alt="DuneBox sandcam logo" width="96" />
   <h1>🏜️ DuneBox sandcam</h1>
   <p><strong><em>The hackable Python AR sandbox.</em></strong></p>
   <p>

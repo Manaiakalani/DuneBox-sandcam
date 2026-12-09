@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="DuneBox sandcam logo">
+<rect width="96" height="96" rx="22" fill="#37452C"/>
+<g fill="none" stroke="#E9D9A8" stroke-width="1.6" opacity=".55"><ellipse cx="50" cy="50" rx="38" ry="30"/><ellipse cx="50" cy="50" rx="30" ry="22"/><ellipse cx="46" cy="50" rx="21" ry="14"/></g>
+<path d="M22 32 V22 H32 M64 22 H74 V32 M74 64 V74 H64 M32 74 H22 V64" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48" cy="48" r="13" fill="#F2DDA4"/><circle cx="48" cy="48" r="6.5" fill="#37452C"/><circle cx="51" cy="45" r="2" fill="#F2DDA4"/>
+</svg>
