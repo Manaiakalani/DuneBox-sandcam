@@ -11,6 +11,7 @@
     <a href="#quick-start">Quick Start</a> &middot;
     <a href="#license">License</a>
   </p>
+  <img src="docs/assets/hero.gif" alt="DuneBox sandcam screenshot" width="800" />
 </div>
 
 A lightweight augmented reality sandbox for Windows, built with Python and pygame. The default depth sensor is a Kinect v2 through the Kinect for Windows SDK. Features biome-aware creatures, ArUco marker triggers, and an AI guide.
