@@ -1,11 +1,18 @@
-# 🏜️ DuneBox sandcam
-
-> *The hackable Python AR sandbox.*
+<div align="center">
+  <h1>🏜️ DuneBox sandcam</h1>
+  <p><strong><em>The hackable Python AR sandbox.</em></strong></p>
+  <p>
+    <img src="https://img.shields.io/badge/status-proof%20of%20concept-orange" alt="Status" />
+    <img src="https://img.shields.io/badge/lang-Python-yellow" alt="Language" />
+  </p>
+  <p>
+    <a href="#features">Features</a> &middot;
+    <a href="#quick-start">Quick Start</a> &middot;
+    <a href="#license">License</a>
+  </p>
+</div>
 
 A lightweight augmented reality sandbox for Windows, built with Python and pygame. The default depth sensor is a Kinect v2 through the Kinect for Windows SDK. Features biome-aware creatures, ArUco marker triggers, and an AI guide.
-
-![Status](https://img.shields.io/badge/status-proof%20of%20concept-orange)
-![Language](https://img.shields.io/badge/lang-Python-yellow)
 
 ## Features
 
