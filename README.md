@@ -185,7 +185,7 @@ DuneBox-sandcam/
 
 ## License
 
-Retains the original license from the [sandcam](https://github.com/martinellimakes/sandcam) project.
+MIT. See [LICENSE](LICENSE) for details. Bundled Kinect v1 DLL licenses are listed in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
 ## Build Guide
 
