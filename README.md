@@ -5,16 +5,22 @@
   <p>
     <img src="https://img.shields.io/badge/status-proof%20of%20concept-orange" alt="Status" />
     <img src="https://img.shields.io/badge/lang-Python-yellow" alt="Language" />
+    <a href="https://github.com/Manaiakalani/DuneBox-sandcam/actions/workflows/ci.yml"><img src="https://github.com/Manaiakalani/DuneBox-sandcam/actions/workflows/ci.yml/badge.svg" alt="CI workflow" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT" /></a>
   </p>
   <p>
     <a href="#features">Features</a> &middot;
     <a href="#quick-start">Quick Start</a> &middot;
+    <a href="https://manaiakalani.github.io/DuneBox-docs/">Build guide</a> &middot;
+    <a href="#development--tests">Development &amp; tests</a> &middot;
     <a href="#license">License</a>
   </p>
   <img src="docs/assets/hero.gif" alt="DuneBox sandcam screenshot" width="800" />
 </div>
 
-A lightweight augmented reality sandbox for Windows, built with Python and pygame. The default depth sensor is a Kinect v2 through the Kinect for Windows SDK. Features biome-aware creatures, ArUco marker triggers, and an AI guide.
+A lightweight, hackable augmented reality sandbox (AR sandbox) for Windows, built with Python and pygame. The default depth sensor is a Kinect v2 through the Kinect for Windows SDK; no sensor? It runs in mouse-simulator mode. Features biome-aware creatures, ArUco marker triggers, classroom mini-games, a tablet web dashboard, and an optional AI guide.
+
+**Tech stack:** Python 3.11+ · [pygame](https://www.pygame.org/) · [OpenCV](https://opencv.org/) (ArUco marker detection) · NumPy · SciPy · websockets · optional depth-sensor SDKs (pykinect2, libfreenect, pyorbbecsdk, pyrealsense2, pyk4a).
 
 ## Features
 
@@ -172,9 +178,28 @@ DuneBox-sandcam/
 └── sandcam-settings.example.json # Portable first-run defaults
 ```
 
+## Development & tests
+
+```bash
+uv venv --python 3.12
+uv pip install -e .
+uv pip install ruff
+uv run --no-sync ruff check .
+SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy uv run --no-sync python smoke_headless.py 30
+uv run --no-sync python -m unittest test_ai_guide test_vision test_bridge test_creatures test_volcano test_sensor_api test_game_modes test_renderer test_depth_server test_ui test_terrain_io test_health test_kiosk test_buttons test_classroom test_depth_relay -v
+node --test web/voice.test.js
+```
+
+Only the base dependencies are needed: sensor extras require native SDKs and are optional. CI (`.github/workflows/ci.yml`) runs these checks on Windows for Python 3.11 and 3.12.
+
+## Contributing
+
+Issues and pull requests are welcome. See [AGENTS.md](AGENTS.md) for the flat-script layout, CI commands, and sensor-bridge pitfalls before changing code. For hardware, calibration, and classroom setup, see the [DuneBox Build Guide](https://manaiakalani.github.io/DuneBox-docs/).
+
 ## See Also
 
 - **[DuneBox](https://github.com/Manaiakalani/DuneBox)**: C++/OpenFrameworks companion project with GPU water simulation
+- **[DuneBox Build Guide](https://manaiakalani.github.io/DuneBox-docs/)**: hardware, physical build, setup, calibration, troubleshooting, classroom and kiosk guides
 
 ## Credits & Acknowledgments
 

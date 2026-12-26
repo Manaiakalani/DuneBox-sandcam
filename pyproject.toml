@@ -1,7 +1,19 @@
 [project]
 name = "sandcam"
 dynamic = ["version"]
-description = "AR sandbox POC — mouse-sculpted terrain with elevation rendering"
+description = "DuneBox sandcam: a hackable Python AR sandbox with Kinect depth sensing, biome creatures, ArUco marker triggers, and a mouse simulator for hardware-free development."
+readme = "README.md"
+keywords = [
+    "ar-sandbox",
+    "augmented-reality",
+    "aruco",
+    "computer-vision",
+    "kinect",
+    "opencv",
+    "pygame",
+    "python",
+    "sandbox",
+]
 requires-python = ">=3.11"
 dependencies = [
     "numpy>=2.4.4",
